@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SiRPA | Activities</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="logo">
+      <h2>SiRPA</h2>
+      <span>Admin Panel</span>
+    </div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="activities.html" class="active">Activities</a>
+      <a href="users.html">Users</a>
+      <a href="index.html" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Page Content -->
+  <main class="container">
+
+    <h1>All Activities</h1>
+    <p class="subtitle">
+      List of all coordination activities recorded in the system
+    </p>
+
+    <!-- Activities Table -->
+    <div class="card">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Assigned To</th>
+            <th>Due Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <!-- 🔥 Firestore data will be injected here -->
+        <tbody id="activitiesTable">
+          <!-- Data loaded from activities.js -->
+        </tbody>
+
+      </table>
+    </div>
+
+  </main>
+
+  <!-- Firebase / Firestore Logic -->
+  <script type="module" src="activities.js"></script>
+
+</body>
+</html>

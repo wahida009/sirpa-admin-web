@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SiRPA | Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="logo">
+      <h2>SiRPA</h2>
+      <span>Admin Panel</span>
+    </div>
+    <nav>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="activities.html">Activities</a>
+      <a href="users.html">Users</a>
+      <a href="index.html" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Page Content -->
+  <main class="container">
+
+    <h1>Dashboard</h1>
+    <p class="subtitle">
+      Overview of coordination activities within the department
+    </p>
+
+    <!-- Summary Cards -->
+<div class="dashboard-cards">
+
+  <div class="card">
+    <h3>Total Activities</h3>
+    <p id="totalActivities">0</p>
+  </div>
+
+  <div class="card">
+    <h3>Pending</h3>
+    <p id="pendingCount">0</p>
+  </div>
+
+  <div class="card">
+    <h3>In Progress</h3>
+    <p id="progressCount">0</p>
+  </div>
+
+  <div class="card">
+    <h3>Completed</h3>
+    <p id="completedCount">0</p>
+  </div>
+
+  <div class="card">
+    <h3>Delayed</h3>
+    <p id="delayedCount">0</p>
+  </div>
+
+</div>
+
+<script type="module" src="dashboard.js"></script>
+
+
+    <!-- Quick Actions -->
+    <div class="card action-card">
+      <h2>Quick Actions</h2>
+      <p>
+        Use the shortcuts below to manage coordination activities efficiently.
+      </p>
+
+      <div class="actions">
+        <a href="activities.html" class="primary-btn">View Activities</a>
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>

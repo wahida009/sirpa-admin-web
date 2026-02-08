@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SiRPA | Users</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="logo">
+      <h2>SiRPA</h2>
+      <span>Admin Panel</span>
+    </div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="activities.html">Activities</a>
+      <a href="users.html" class="active">Users</a>
+      <a href="index.html" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Page Content -->
+  <main class="container">
+
+    <h1>User Management</h1>
+    <p class="subtitle">
+      Manage system users who can access the SiRPA mobile application
+    </p>
+
+    <!-- Add User Card -->
+    <div class="card">
+      <h3>Add New User</h3>
+
+      <form id="addUserForm" class="form-grid">
+        <div>
+          <label>Full Name</label>
+          <input type="text" id="name" placeholder="Enter full name" required />
+        </div>
+
+        <div>
+          <label>Email</label>
+          <input type="email" id="email" placeholder="Enter email address" required />
+        </div>
+
+        <div>
+          <label>Role</label>
+          <select id="role" required>
+            <option value="">Select role</option>
+            <option value="admin">Admin / Head Unit</option>
+            <option value="user">Staff / Officer</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Temporary Password</label>
+          <input type="password" id="password" placeholder="Set initial password" required />
+        </div>
+
+        <button type="submit" class="btn-primary">
+          Add User
+        </button>
+      </form>
+    </div>
+
+    <!-- Users Table -->
+    <div class="card">
+      <h3>Registered Users</h3>
+
+      <table class="table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="usersTable">
+          <!-- Loaded from users.js -->
+          <tr>
+            <td>1</td>
+            <td>Ali Ahmad</td>
+            <td>ali@test.com</td>
+            <td><span class="badge admin">Admin</span></td>
+            <td>
+              <button class="btn-danger">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <script type="module" src="users.js"></script>
+</body>
+</html>

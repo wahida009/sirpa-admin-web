@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SiRPA | Admin Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+
+  <div class="login-container">
+    <div class="login-card">
+
+      <h2 class="login-title">SiRPA</h2>
+      <p class="login-subtitle">Admin Panel Login</p>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="admin@sirpa.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter password"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn-primary full-width">
+          Login
+        </button>
+      </form>
+
+      <p class="login-note">
+        Authorized administrators only
+      </p>
+
+    </div>
+  </div>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
